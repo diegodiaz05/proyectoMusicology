@@ -32,3 +32,25 @@ h1{
     padding: 15px 50px;
     
   }
+  .hero{
+    background-image: url(../assets/images/background.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    min-width: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 0 0 40px;
+  }
+  .hero-content{
+    max-width: 500px;
+  }
+  .boton{
+    background-color: #ff6309 ;
+    padding: 10px;
+    color: white;
+    font-family: "Oswald", sans-serif;
+    display: inline-block;
+    text-decoration: none;
+  }
